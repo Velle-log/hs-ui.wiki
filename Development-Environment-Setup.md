@@ -15,6 +15,6 @@ Use `nvm` to install `node: v12.7.0` with `npm: v6.10.0`
 
 ## Run the server
 
-`ng serve`
+`npm start`
 
 Visit the browser at [http://localhost:4200](http://localhost:4200).
